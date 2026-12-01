@@ -7,7 +7,7 @@ import { AdsterraBanner } from "@/components/adsterra-banner";
 import { LEADERBOARD, RECTANGLE } from "@/lib/ads";
 
 export const metadata: Metadata = {
-  title: `Pets Universe codes (November 2026) — ${codes.length} working Pet Universe codes`,
+  title: `Pets Universe codes (${new Date(`${LAST_CHECKED}T00:00:00Z`).toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}) — ${codes.length} working Pet Universe codes`,
   description: `All ${codes.length} working Pets Universe (Pet Universe) codes for Roblox, with the exact reward for each: Coins, Luck, Hatch, Critical and Rubies potions plus fruit. Checked ${LAST_CHECKED}.`,
   alternates: { canonical: "/codes/" },
 };
